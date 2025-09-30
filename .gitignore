@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local data files (not for source control)
+sentencias.db
+sentencias_pdf/
+importar/
+SENTENCIAS DEFINITIVAS/
+
+# Logs
+*.log
+

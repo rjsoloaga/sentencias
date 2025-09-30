@@ -1,0 +1,7 @@
+PyMuPDF
+scikit-learn
+numpy
+transformers
+huggingface_hub
+tqdm
+torch
